@@ -1,0 +1,24 @@
+LLM MONTHLY COST ESTIMATION
+========================================
+
+Chats per day: 1000
+Days per month: 30
+Input price per 1M tokens: $0.1
+Output price per 1M tokens: $0.5
+
+TOKEN USAGE
+----------------------------------------
+Daily input tokens: 1,500,000
+Daily output tokens: 400,000
+Monthly input tokens: 45,000,000
+Monthly output tokens: 12,000,000
+
+COST DETAILS
+----------------------------------------
+Daily input cost: $0.15
+Daily output cost: $0.20
+Daily total cost: $0.35
+
+Monthly input cost: $4.50
+Monthly output cost: $6.00
+Monthly total cost: $10.50
