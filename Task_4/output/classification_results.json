@@ -1,0 +1,512 @@
+[
+    {
+        "prompt": "classification_v1.txt",
+        "results": [
+            {
+                "ticket_id": 1,
+                "expected_category": "Billing",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Billing\",\n    \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 2,
+                "expected_category": "Billing",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Billing\",\n    \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 3,
+                "expected_category": "Billing",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": true,
+                "raw_response": "{\n    \"category\": \"Billing\",\n    \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 4,
+                "expected_category": "Billing",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Billing\",\n    \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 5,
+                "expected_category": "Billing",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "Based on the content of the ticket, I would classify it as:\n\nCategory: Billing\nPriority: Medium"
+            },
+            {
+                "ticket_id": 6,
+                "expected_category": "Technical",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"High\"\n}"
+            },
+            {
+                "ticket_id": 7,
+                "expected_category": "Technical",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"Low\"\n}"
+            },
+            {
+                "ticket_id": 8,
+                "expected_category": "Technical",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"Low\"\n}"
+            },
+            {
+                "ticket_id": 9,
+                "expected_category": "Technical",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 10,
+                "expected_category": "Technical",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"Low\"\n}"
+            },
+            {
+                "ticket_id": 11,
+                "expected_category": "Account",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"High\"\n}"
+            },
+            {
+                "ticket_id": 12,
+                "expected_category": "Account",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"Low\"\n}"
+            },
+            {
+                "ticket_id": 13,
+                "expected_category": "Account",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\n    \"category\": \"Account\",\n    \"priority\": \"Low\"\n}"
+            },
+            {
+                "ticket_id": 14,
+                "expected_category": "Account",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": false,
+                "raw_response": "{\n    \"category\": \"Technical\",\n    \"priority\": \"Low\"\n}\nThe ticket is classified as Technical because it's related to an issue with the account's functionality (being locked after login attempts), rather than a billing or account-related issue. The priority is Low because the customer is not reporting a critical issue that would prevent them from accessing their account, but rather a minor inconvenience."
+            },
+            {
+                "ticket_id": 15,
+                "expected_category": "Account",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "Based on the content of the ticket, I would classify it as:\n\nCategory: Technical\nPriority: Medium\n\nThe reason for this classification is that the customer is requesting to update their profile information, which is a technical task that requires assistance from the support team. The request is not related to billing or account issues, which is why I classified it as Technical. The medium priority is assigned because the customer is requesting a relatively straightforward update, which is not a critical or urgent issue."
+            }
+        ]
+    },
+    {
+        "prompt": "classification_v2.txt",
+        "results": [
+            {
+                "ticket_id": 1,
+                "expected_category": "Billing",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Billing\",\n  \"priority\": \"High\"\n}"
+            },
+            {
+                "ticket_id": 2,
+                "expected_category": "Billing",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Billing\",\n  \"priority\": \"Low\"\n}"
+            },
+            {
+                "ticket_id": 3,
+                "expected_category": "Billing",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": false,
+                "raw_response": "{\n  \"category\": \"Billing\",\n  \"priority\": \"High\"\n}"
+            },
+            {
+                "ticket_id": 4,
+                "expected_category": "Billing",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\n  \"category\": \"Billing\",\n  \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 5,
+                "expected_category": "Billing",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Billing\",\n  \"priority\": \"Low\"\n}"
+            },
+            {
+                "ticket_id": 6,
+                "expected_category": "Technical",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Technical\",\n  \"priority\": \"High\"\n}"
+            },
+            {
+                "ticket_id": 7,
+                "expected_category": "Technical",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Technical\",\n  \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 8,
+                "expected_category": "Technical",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\n  \"category\": \"Technical\",\n  \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 9,
+                "expected_category": "Technical",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Technical\",\n  \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 10,
+                "expected_category": "Technical",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\n  \"category\": \"Technical\",\n  \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 11,
+                "expected_category": "Account",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Account\",\n  \"priority\": \"High\"\n}"
+            },
+            {
+                "ticket_id": 12,
+                "expected_category": "Account",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Account\",\n  \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 13,
+                "expected_category": "Account",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\n  \"category\": \"Account\",\n  \"priority\": \"Medium\"\n}"
+            },
+            {
+                "ticket_id": 14,
+                "expected_category": "Account",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Account\",\n  \"priority\": \"High\"\n}"
+            },
+            {
+                "ticket_id": 15,
+                "expected_category": "Account",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\n  \"category\": \"Account\",\n  \"priority\": \"Low\"\n}"
+            }
+        ]
+    },
+    {
+        "prompt": "classification_v3.txt",
+        "results": [
+            {
+                "ticket_id": 1,
+                "expected_category": "Billing",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Billing\", \"priority\": \"High\"}"
+            },
+            {
+                "ticket_id": 2,
+                "expected_category": "Billing",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Billing\", \"priority\": \"Low\"}"
+            },
+            {
+                "ticket_id": 3,
+                "expected_category": "Billing",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": false,
+                "raw_response": "{\"category\": \"Billing\", \"priority\": \"High\"}"
+            },
+            {
+                "ticket_id": 4,
+                "expected_category": "Billing",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Billing\", \"priority\": \"High\"}"
+            },
+            {
+                "ticket_id": 5,
+                "expected_category": "Billing",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Billing",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Billing\", \"priority\": \"Low\"}"
+            },
+            {
+                "ticket_id": 6,
+                "expected_category": "Technical",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Technical\", \"priority\": \"High\"}"
+            },
+            {
+                "ticket_id": 7,
+                "expected_category": "Technical",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+            },
+            {
+                "ticket_id": 8,
+                "expected_category": "Technical",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": false,
+                "raw_response": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+            },
+            {
+                "ticket_id": 9,
+                "expected_category": "Technical",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Medium"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Technical\", \"priority\": \"Medium\"}"
+            },
+            {
+                "ticket_id": 10,
+                "expected_category": "Technical",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Technical",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Technical\", \"priority\": \"Low\"}"
+            },
+            {
+                "ticket_id": 11,
+                "expected_category": "Account",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Account\", \"priority\": \"High\"}"
+            },
+            {
+                "ticket_id": 12,
+                "expected_category": "Account",
+                "expected_priority": "Medium",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": false,
+                "raw_response": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+            },
+            {
+                "ticket_id": 13,
+                "expected_category": "Account",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+            },
+            {
+                "ticket_id": 14,
+                "expected_category": "Account",
+                "expected_priority": "High",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "High"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Account\", \"priority\": \"High\"}"
+            },
+            {
+                "ticket_id": 15,
+                "expected_category": "Account",
+                "expected_priority": "Low",
+                "prediction": {
+                    "category": "Account",
+                    "priority": "Low"
+                },
+                "correct": true,
+                "raw_response": "{\"category\": \"Account\", \"priority\": \"Low\"}"
+            }
+        ]
+    }
+]

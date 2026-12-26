@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": 1,
+    "paragraph": "Arun is a Python developer with 3 years of experience. He has worked with Python, Django, REST APIs and MySQL to build web applications.",
+    "expected": {
+      "name": "Arun",
+      "skills": ["Python", "Django", "REST APIs", "MySQL"],
+      "years_experience": 3
+    }
+  },
+  {
+    "id": 2,
+    "paragraph": "Priya is a data analyst with 5 years of experience. She is skilled in SQL, Excel, Power BI, Python and data visualization.",
+    "expected": {
+      "name": "Priya",
+      "skills": ["SQL", "Excel", "Power BI", "Python", "Data Visualization"],
+      "years_experience": 5
+    }
+  },
+  {
+    "id": 3,
+    "paragraph": "Rahul is a frontend developer with 2 years of experience. His technical skills include HTML, CSS, JavaScript and React.",
+    "expected": {
+      "name": "Rahul",
+      "skills": ["HTML", "CSS", "JavaScript", "React"],
+      "years_experience": 2
+    }
+  },
+  {
+    "id": 4,
+    "paragraph": "Meena is a machine learning engineer with 4 years of experience. She has knowledge of Python, TensorFlow, PyTorch and machine learning.",
+    "expected": {
+      "name": "Meena",
+      "skills": ["Python", "TensorFlow", "PyTorch", "Machine Learning"],
+      "years_experience": 4
+    }
+  },
+  {
+    "id": 5,
+    "paragraph": "Karthik is a cloud engineer with 6 years of experience. He has worked with AWS, Docker, Kubernetes, Linux and CI/CD pipelines.",
+    "expected": {
+      "name": "Karthik",
+      "skills": ["AWS", "Docker", "Kubernetes", "Linux", "CI/CD"],
+      "years_experience": 6
+    }
+  }
+]

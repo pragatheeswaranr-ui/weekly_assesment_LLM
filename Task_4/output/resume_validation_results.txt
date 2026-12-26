@@ -1,0 +1,4 @@
+RESUME VALIDATION RESULTS
+
+Plain mode: 0/5 invalid outputs
+JSON mode: 0/5 invalid outputs

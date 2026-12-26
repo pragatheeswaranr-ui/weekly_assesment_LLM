@@ -1,0 +1,5 @@
+CLASSIFICATION ACCURACY
+
+classification_v1.txt: 5/15 (33.33%)
+classification_v2.txt: 10/15 (66.67%)
+classification_v3.txt: 12/15 (80.0%)

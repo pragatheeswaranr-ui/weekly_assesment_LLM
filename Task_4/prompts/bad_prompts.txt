@@ -1,0 +1,20 @@
+
+BAD PROMPT 1:
+Read this ticket and tell me what it is about.
+
+Improved Prompt 1:
+Classify the customer support ticket into exactly one category: Billing, Technical or Account. Assign exactly one priority: Low, Medium or High. Return only valid JSON with category and priority fields.
+
+
+BAD PROMPT 2:
+Tell me what this resume says.
+
+Improved Prompt 2:
+Extract the candidate's name, technical skills and total years of experience from the resume paragraph. Return the result in JSON with name, skills and years_experience fields. Do not guess missing information.
+
+
+BAD PROMPT 3:
+Solve this problem and give an answer.
+
+Improved Prompt 3:
+Read the word problem carefully. Identify the given values, perform the required calculation and return the final numerical answer with a short explanation. If information is missing, mention it clearly.

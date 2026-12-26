@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Classification",
+        "bad_prompt": "Read this ticket and tell me what it is about.",
+        "bad_response": "I'm ready to help. Please go ahead and provide the ticket text, and I'll do my best to summarize what it's about.",
+        "improved_prompt": "\nYou are a customer support assistant.\nClassify the ticket into Billing, Technical or Account.\nChoose priority Low, Medium or High.\nReturn only JSON with category and priority.\n\nTicket: My payment was deducted twice.\n",
+        "improved_response": "{\"category\": \"Billing\", \"priority\": \"Medium\"}"
+    },
+    {
+        "name": "Resume extraction",
+        "bad_prompt": "Tell me what this resume says.",
+        "bad_response": "I don't see a resume in your message. Could you please paste the text of the resume you'd like me to analyze?",
+        "improved_prompt": "\nExtract name, skills and years of experience.\nReturn valid JSON with name, skills and years_experience.\nDo not guess missing information.\n\nResume: Arun is a Python developer with 3 years\nof experience. He knows Django and MySQL.\n",
+        "improved_response": "Here is the extracted information in JSON format:\n\n```\n{\n  \"name\": \"Arun\",\n  \"skills\": [\"Django\", \"MySQL\"],\n  \"years_experience\": 3\n}\n```\n\nI have not made any assumptions about any missing information, as per your request."
+    },
+    {
+        "name": "Math problem",
+        "bad_prompt": "Solve this problem and give an answer.",
+        "bad_response": "I'd be happy to help, but you didn't provide a problem for me to solve. Please provide the problem you'd like me to solve, and I'll do my best to provide a solution and an answer.",
+        "improved_prompt": "\nSolve this word problem.\nThink step by step and show a short calculation.\nGive the final numerical answer.\n\nQuestion: A person has 20 apples and buys 5 more.\nHow many apples are there now?\n",
+        "improved_response": "To find the total number of apples, we need to add the initial number of apples (20) to the number of apples bought (5).\n\n20 (initial apples) + 5 (additional apples) = 25\n\nThere are 25 apples now."
+    }
+]

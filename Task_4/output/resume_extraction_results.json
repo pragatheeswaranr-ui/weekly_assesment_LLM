@@ -1,0 +1,213 @@
+[
+    {
+        "resume_id": 1,
+        "expected": {
+            "name": "Arun",
+            "skills": [
+                "Python",
+                "Django",
+                "REST APIs",
+                "MySQL"
+            ],
+            "years_experience": 3
+        },
+        "plain_output": {
+            "raw_response": "Here is the extracted information in JSON format:\n\n```\n{\n  \"name\": \"Arun\",\n  \"skills\": [\"Python\", \"Django\", \"REST APIs\", \"MySQL\"],\n  \"years_experience\": 3\n}\n```",
+            "status": "Valid",
+            "data": {
+                "name": "Arun",
+                "skills": [
+                    "Python",
+                    "Django",
+                    "REST APIs",
+                    "MySQL"
+                ],
+                "years_experience": 3
+            }
+        },
+        "json_mode_output": {
+            "raw_response": "{\"name\": \"Arun\", \"skills\": [\"Python\", \"Django\", \"REST APIs\", \"MySQL\"], \"years_experience\": 3}",
+            "status": "Valid",
+            "data": {
+                "name": "Arun",
+                "skills": [
+                    "Python",
+                    "Django",
+                    "REST APIs",
+                    "MySQL"
+                ],
+                "years_experience": 3
+            }
+        }
+    },
+    {
+        "resume_id": 2,
+        "expected": {
+            "name": "Priya",
+            "skills": [
+                "SQL",
+                "Excel",
+                "Power BI",
+                "Python",
+                "Data Visualization"
+            ],
+            "years_experience": 5
+        },
+        "plain_output": {
+            "raw_response": "Here is the extracted information in JSON format:\n\n```\n{\n  \"name\": \"Priya\",\n  \"skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"Data Visualization\"],\n  \"years_experience\": 5\n}\n```",
+            "status": "Valid",
+            "data": {
+                "name": "Priya",
+                "skills": [
+                    "SQL",
+                    "Excel",
+                    "Power BI",
+                    "Python",
+                    "Data Visualization"
+                ],
+                "years_experience": 5
+            }
+        },
+        "json_mode_output": {
+            "raw_response": "{\"name\": \"Priya\", \"skills\": [\"SQL\", \"Excel\", \"Power BI\", \"Python\", \"data visualization\"], \"years_experience\": 5}",
+            "status": "Valid",
+            "data": {
+                "name": "Priya",
+                "skills": [
+                    "SQL",
+                    "Excel",
+                    "Power BI",
+                    "Python",
+                    "data visualization"
+                ],
+                "years_experience": 5
+            }
+        }
+    },
+    {
+        "resume_id": 3,
+        "expected": {
+            "name": "Rahul",
+            "skills": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "React"
+            ],
+            "years_experience": 2
+        },
+        "plain_output": {
+            "raw_response": "Here is the extracted information in JSON format:\n\n```\n{\n  \"name\": \"Rahul\",\n  \"skills\": [\"HTML\", \"CSS\", \"JavaScript\", \"React\"],\n  \"years_experience\": 2\n}\n```",
+            "status": "Valid",
+            "data": {
+                "name": "Rahul",
+                "skills": [
+                    "HTML",
+                    "CSS",
+                    "JavaScript",
+                    "React"
+                ],
+                "years_experience": 2
+            }
+        },
+        "json_mode_output": {
+            "raw_response": "{\"name\": \"Rahul\", \"skills\": [\"HTML\", \"CSS\", \"JavaScript\", \"React\"], \"years_experience\": 2}",
+            "status": "Valid",
+            "data": {
+                "name": "Rahul",
+                "skills": [
+                    "HTML",
+                    "CSS",
+                    "JavaScript",
+                    "React"
+                ],
+                "years_experience": 2
+            }
+        }
+    },
+    {
+        "resume_id": 4,
+        "expected": {
+            "name": "Meena",
+            "skills": [
+                "Python",
+                "TensorFlow",
+                "PyTorch",
+                "Machine Learning"
+            ],
+            "years_experience": 4
+        },
+        "plain_output": {
+            "raw_response": "Here is the extracted information in JSON format:\n\n```\n{\n  \"name\": \"Meena\",\n  \"skills\": [\"Python\", \"TensorFlow\", \"PyTorch\", \"machine learning\"],\n  \"years_experience\": 4\n}\n```",
+            "status": "Valid",
+            "data": {
+                "name": "Meena",
+                "skills": [
+                    "Python",
+                    "TensorFlow",
+                    "PyTorch",
+                    "machine learning"
+                ],
+                "years_experience": 4
+            }
+        },
+        "json_mode_output": {
+            "raw_response": "{\"name\": \"Meena\", \"skills\": [\"Python\", \"TensorFlow\", \"PyTorch\", \"machine learning\"], \"years_experience\": 4}",
+            "status": "Valid",
+            "data": {
+                "name": "Meena",
+                "skills": [
+                    "Python",
+                    "TensorFlow",
+                    "PyTorch",
+                    "machine learning"
+                ],
+                "years_experience": 4
+            }
+        }
+    },
+    {
+        "resume_id": 5,
+        "expected": {
+            "name": "Karthik",
+            "skills": [
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "Linux",
+                "CI/CD"
+            ],
+            "years_experience": 6
+        },
+        "plain_output": {
+            "raw_response": "Here is the extracted information in JSON format:\n\n```\n{\n  \"name\": \"Karthik\",\n  \"skills\": [\"AWS\", \"Docker\", \"Kubernetes\", \"Linux\", \"CI/CD pipelines\"],\n  \"years_experience\": 6\n}\n```",
+            "status": "Valid",
+            "data": {
+                "name": "Karthik",
+                "skills": [
+                    "AWS",
+                    "Docker",
+                    "Kubernetes",
+                    "Linux",
+                    "CI/CD pipelines"
+                ],
+                "years_experience": 6
+            }
+        },
+        "json_mode_output": {
+            "raw_response": "{\"name\": \"Karthik\", \"skills\": [\"AWS\", \"Docker\", \"Kubernetes\", \"Linux\", \"CI/CD pipelines\"], \"years_experience\": 6}",
+            "status": "Valid",
+            "data": {
+                "name": "Karthik",
+                "skills": [
+                    "AWS",
+                    "Docker",
+                    "Kubernetes",
+                    "Linux",
+                    "CI/CD pipelines"
+                ],
+                "years_experience": 6
+            }
+        }
+    }
+]

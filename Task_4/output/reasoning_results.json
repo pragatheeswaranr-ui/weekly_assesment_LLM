@@ -1,0 +1,37 @@
+[
+    {
+        "problem_id": 1,
+        "question": "Ravi has 12 apples and buys 8 more. He gives 5 to his friend. How many apples are left?",
+        "expected_answer": 15,
+        "normal_response": "To solve this problem, we need to follow the order of operations:\n\n1. Ravi starts with 12 apples.\n2. He buys 8 more apples, so now he has 12 + 8 = 20 apples.\n3. He gives 5 apples to his friend, so now he has 20 - 5 = 15 apples.\n\nTherefore, Ravi has 15 apples left.",
+        "step_by_step_response": "To solve this problem, let's break it down step by step:\n\n1. Ravi starts with 12 apples.\n2. He buys 8 more apples, so now he has 12 + 8 = 20 apples.\n3. He gives 5 apples to his friend, so now he has 20 - 5 = 15 apples left.\n\nFinal answer: Ravi has 15 apples left."
+    },
+    {
+        "problem_id": 2,
+        "question": "One pen costs 10 rupees. What is the cost of 7 pens?",
+        "expected_answer": 70,
+        "normal_response": "To find the cost of 7 pens, we need to multiply the cost of one pen by 7.\n\nCost of one pen = 10 rupees\nNumber of pens = 7\n\nCost of 7 pens = 10 rupees x 7\n= 70 rupees\n\nTherefore, the cost of 7 pens is 70 rupees.",
+        "step_by_step_response": "To find the cost of 7 pens, we need to multiply the cost of one pen by 7.\n\nCost of one pen = 10 rupees\nNumber of pens = 7\n\nCost of 7 pens = Cost of one pen x Number of pens\n= 10 rupees x 7\n= 70 rupees\n\nTherefore, the cost of 7 pens is 70 rupees."
+    },
+    {
+        "problem_id": 3,
+        "question": "A class has 40 students. 15 are girls. How many are boys?",
+        "expected_answer": 25,
+        "normal_response": "To find the number of boys, we need to subtract the number of girls from the total number of students.\n\nTotal number of students = 40\nNumber of girls = 15\n\nNumber of boys = Total number of students - Number of girls\n= 40 - 15\n= 25\n\nTherefore, there are 25 boys in the class.",
+        "step_by_step_response": "To solve this problem, we need to find the number of boys in the class. We can do this by subtracting the number of girls from the total number of students.\n\nStep 1: Identify the total number of students: 40\nStep 2: Identify the number of girls: 15\nStep 3: Subtract the number of girls from the total number of students: 40 - 15 = 25\n\nTherefore, there are 25 boys in the class."
+    },
+    {
+        "problem_id": 4,
+        "question": "A car travels 60 km per hour. How far will it travel in 3 hours?",
+        "expected_answer": 180,
+        "normal_response": "To find the distance traveled, we need to multiply the speed (60 km/h) by the time (3 hours).\n\nDistance = Speed x Time\nDistance = 60 km/h x 3 h\nDistance = 180 km\n\nThe car will travel 180 km in 3 hours.",
+        "step_by_step_response": "To solve this problem, we need to multiply the speed of the car (60 km/h) by the time it travels (3 hours).\n\nDistance = Speed x Time\nDistance = 60 km/h x 3 hours\nDistance = 180 km\n\nTherefore, the car will travel 180 km in 3 hours."
+    },
+    {
+        "problem_id": 5,
+        "question": "Meena has 100 rupees. She spends 35 on a book and 20 on a pen. How much remains?",
+        "expected_answer": 45,
+        "normal_response": "To find out how much money remains, we need to subtract the amount Meena spent from the total amount she had.\n\nMeena had 100 rupees initially.\nShe spent 35 rupees on a book.\nShe spent 20 rupees on a pen.\n\nTotal amount spent = 35 + 20 = 55 rupees\n\nNow, subtract the total amount spent from the initial amount:\n\n100 - 55 = 45\n\nSo, Meena has 45 rupees remaining.",
+        "step_by_step_response": "To solve this problem, we need to subtract the amount Meena spent on the book and the pen from the total amount she had.\n\nStep 1: Subtract the amount spent on the book (35 rupees) from the total amount (100 rupees)\n100 - 35 = 65\n\nStep 2: Subtract the amount spent on the pen (20 rupees) from the result (65 rupees)\n65 - 20 = 45\n\nExplanation: We first subtracted the amount spent on the book, which left us with 65 rupees. Then, we subtracted the amount spent on the pen, which left us with 45 rupees.\n\nFinal answer: 45"
+    }
+]

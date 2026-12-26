@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "ticket": "I was charged twice for my monthly subscription.",
+    "expected_category": "Billing",
+    "expected_priority": "High"
+  },
+  {
+    "id": 2,
+    "ticket": "I want to know when my next invoice will be generated.",
+    "expected_category": "Billing",
+    "expected_priority": "Low"
+  },
+  {
+    "id": 3,
+    "ticket": "My refund has not been credited to my bank account.",
+    "expected_category": "Billing",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 4,
+    "ticket": "My credit card payment keeps getting declined.",
+    "expected_category": "Billing",
+    "expected_priority": "High"
+  },
+  {
+    "id": 5,
+    "ticket": "Please send me a copy of my previous invoice.",
+    "expected_category": "Billing",
+    "expected_priority": "Low"
+  },
+  {
+    "id": 6,
+    "ticket": "The application crashes every time I try to open it.",
+    "expected_category": "Technical",
+    "expected_priority": "High"
+  },
+  {
+    "id": 7,
+    "ticket": "The dashboard is loading very slowly.",
+    "expected_category": "Technical",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 8,
+    "ticket": "I cannot upload my documents because the upload button is not working.",
+    "expected_category": "Technical",
+    "expected_priority": "High"
+  },
+  {
+    "id": 9,
+    "ticket": "The search feature is not showing correct results.",
+    "expected_category": "Technical",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 10,
+    "ticket": "The application font size is slightly too small.",
+    "expected_category": "Technical",
+    "expected_priority": "Low"
+  },
+  {
+    "id": 11,
+    "ticket": "Someone accessed my account without my permission.",
+    "expected_category": "Account",
+    "expected_priority": "High"
+  },
+  {
+    "id": 12,
+    "ticket": "I forgot my password and cannot log in.",
+    "expected_category": "Account",
+    "expected_priority": "Medium"
+  },
+  {
+    "id": 13,
+    "ticket": "I want to change the email address linked to my account.",
+    "expected_category": "Account",
+    "expected_priority": "Low"
+  },
+  {
+    "id": 14,
+    "ticket": "My account has been locked after several login attempts.",
+    "expected_category": "Account",
+    "expected_priority": "High"
+  },
+  {
+    "id": 15,
+    "ticket": "Please help me update my profile information.",
+    "expected_category": "Account",
+    "expected_priority": "Low"
+  }
+]
