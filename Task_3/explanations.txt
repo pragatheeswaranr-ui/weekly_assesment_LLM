@@ -1,0 +1,7 @@
+
+1. Encoder-only models like BERT understand the context of words from both directions.
+2. They are mainly used for tasks like text classification, question answering and fill-mask.
+3. Decoder-only models like GPT-2 generate text one token at a time using previous tokens.
+4. They are mainly used for text generation and language modelling.
+5. Transformers replaced RNNs because they process tokens in parallel and handle long-range relationships better.
+6. They also use self-attention, which helps capture relationships between words more effectively.

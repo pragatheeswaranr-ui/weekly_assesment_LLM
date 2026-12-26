@@ -1,0 +1,16 @@
+BERT Fill-Mask Results
+Input Sentence: The capital of France is [MASK]
+
+. : 0.7154
+; : 0.2527
+| : 0.0281
+
+
+GPT-2 Text Generation
+
+Input Prompt: Transformers are useful in natural language processing because
+
+Generated Text:
+Transformers are useful in natural language processing because they allow you to easily write programs that are efficient in a natural language, and are often implemented using some of the most basic algorithms.
+
+If you are familiar with Python, you will notice that
